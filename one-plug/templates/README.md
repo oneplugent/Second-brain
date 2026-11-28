@@ -2,6 +2,9 @@
 
 Ready-to-use emails and forms. Swap anything in {curly brackets} for the real detail, then read it once before sending.
 
+## Inquiry emails
+First replies by event type, the quote email, follow-ups and date unavailable: [inquiries](inquiries/README.md)
+
 ## Emails
 - [Inquiry reply](inquiry-reply.md): first answer to a new lead
 - [Quote follow-up](quote-follow-up.md): when a quote gets no reply
