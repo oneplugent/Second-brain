@@ -1,14 +1,23 @@
 # Call Scripts
 
-Sandler-style scripts: ask permission, set an up-front contract, ask about pain, and let them say no. Before calling, check the [calling rules](../compliance.md).
+Sandler-style scripts: ask permission, set an up-front contract, ask about pain, and let them say no. Before calling, check the [calling rules](../compliance.md): in Florida, 8 AM to 8 PM in the contact's local time, no more than 3 calls to the same person in 24 hours, and check the Do Not Call lists. Keep client names and account details out of this repo.
 
 Swap anything in {curly brackets}. Don't read them word for word. Learn the shape and say it your way.
 
-## Openers by who you're calling
-- [Warm contacts](warm-contacts.md): past One Plug clients, BNI and WPBA connections
-- [LinkedIn connections](linkedin.md)
-- [Business owners about 401(k) plans](business-owner-401k.md)
-- [Education Series follow-ups](education-series-follow-up.md)
+## Who you're calling
+| Audience | Why they matter | Calendar block |
+|---|---|---|
+| [Warm contacts](warm-contacts.md) | Past One Plug clients, BNI and WPBA. Easiest yes, best for warm-ups | Phoning and outreach, Tue to Thu (call these first) |
+| [LinkedIn connections](linkedin.md) | Most of the MASTER call list | Phoning and outreach, Tue to Thu |
+| [Business owners: 401(k)](business-owner-401k.md) | A plan brings in the owner and the whole team | 401(k) prospecting, Mon, Tue, Fri at noon |
+| [Business owners: key person, buy-sell, succession](business-owners-succession.md) | Larger cases. Often brings in partners, the CPA and the attorney | 401(k) prospecting, Mon, Tue, Fri at noon |
+| [Newlyweds and young families](newlyweds-young-families.md) | Hundreds of past One Plug couples. Life insurance and a first plan | Phoning and outreach, Tue to Thu (evenings work best, before 8 PM) |
+| [Pre-retirees, 55 and up](pre-retirees.md) | Rollovers, retirement income and legacy. Bigger assets | Phoning and outreach, Tue to Thu |
+| [High-earning professionals](high-earning-professionals.md) | Physicians, dentists, attorneys. High income, little time | LinkedIn prospecting, Fri 9 AM, then calls early or late in the day |
+| [Centers of influence](centers-of-influence.md) | CPAs, estate attorneys, realtors, mortgage brokers. One partner can send many clients | After BNI (Thu) and WPBA (Tue), plus phoning and outreach |
+| [Existing clients](existing-clients.md) | Annual reviews keep clients, and happy clients refer | Phoning and outreach, Tue to Thu (book a few each week) |
+| [Tri-State transplants](tri-state-transplants.md) | You made the same move. Old accounts and advisors back home | LinkedIn prospecting, Fri 9 AM, then phoning and outreach |
+| [Education Series follow-ups](education-series-follow-up.md) | Already raised their hand | Within a week of each event |
 
 ## Every call
 - [Voicemails](voicemails.md)
