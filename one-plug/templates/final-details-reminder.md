@@ -12,7 +12,7 @@ We're {weeks} weeks out! Please make sure these are in your client portal by {du
 - Special songs (entrances, first dance, parent dances, cake cutting, last song)
 - Names and phone numbers for your planner and venue contact
 
-Your final payment is due {payment due date}.
+Your final payment is due {payment due date, 7 to 10 days before the event}.
 
 Reply here if anything's changed. Can't wait!
 

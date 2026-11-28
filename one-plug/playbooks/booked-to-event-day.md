@@ -16,7 +16,7 @@ Goal: the client feels looked after, every detail is in the portal, and we show 
 ## 3. Final details (due about 2 weeks before, to confirm)
 - [ ] Send the [final details reminder](../templates/final-details-reminder.md) 3 weeks before (to confirm).
 - [ ] Check the portal: timeline, music lists, special songs and vendor contacts are all in.
-- [ ] Final payment is due before the event (to confirm: how many days before, for example 10 days).
+- [ ] Final payment is due 7 to 10 days before the event. Now and then Chase allows day-of payment, but only with his OK.
 - [ ] Record the payment on the events sheet.
 
 ## 4. Vendor coordination (week of)
@@ -38,7 +38,7 @@ Goal: the client feels looked after, every detail is in the portal, and we show 
 - [ ] Send the [day-before check-in](../templates/day-before-check-in.md)
 
 ## 6. Event day
-- [ ] Arrive in time to finish setup before guests arrive (to confirm: how early, for example 90 minutes).
+- [ ] Arrive 90 minutes before the event starts to set up.
 - [ ] Check in with the venue coordinator and planner.
 - [ ] Sound check the ceremony and toast mics.
 - [ ] Follow the run sheet. Read the room and take guest requests.

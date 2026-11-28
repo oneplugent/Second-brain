@@ -15,7 +15,7 @@ Used in: [Booked to event day, steps 5 and 6](../playbooks/booked-to-event-day.m
 - One Plug crew: {names}
 
 ## Load-in
-- Arrive: {time}
+- Arrive: {time, 90 minutes before start}
 - Load-in door and parking: {notes}
 - Power and setup area: {notes}
 - Sound limits or curfew: {notes}

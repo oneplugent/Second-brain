@@ -11,7 +11,7 @@ Leads come from:
 - Referrals (planners, venues, BNI Alliance, WPBA, past clients)
 - The website contact form
 
-- [ ] Reply within 24 hours, same day if you can (to confirm)
+- [ ] Reply as soon as possible, and never later than 24 hours.
 - [ ] Check the date on the events sheet first. If it's taken, say so kindly and offer a referral.
 - [ ] Use the [inquiry reply](../templates/inquiry-reply.md) template.
 
@@ -33,8 +33,20 @@ Leads come from:
 - [ ] No reply in 3 days? Send the [quote follow-up](../templates/quote-follow-up.md). Try once more after a week, then mark the deal lost (to confirm).
 
 ## 5. Book it
-- [ ] Send the contract (to confirm: which tool, for example DJ Intelligence or a PDF).
-- [ ] Collect the deposit to hold the date (to confirm: deposit amount or percent).
+- [ ] Make the contract in Word, save it as a PDF, and email it to the client.
+- [ ] Free e-sign tool to try: see [Contracts and e-signing](../tools-and-links.md#contracts-and-e-signing).
+- [ ] Collect the deposit to hold the date. It depends on the event total:
+
+| Event total | Deposit |
+|---|---|
+| $600 and under | $200 |
+| $750 to $1,000 | $350 |
+| $1,250 to $2,000 | $500 |
+| $2,000 to $2,750 | $750 |
+| $3,000 | $1,000 |
+
+To confirm with Chase: totals between $600 and $750, between $1,000 and $1,250, between $2,750 and $3,000, and over $3,000. A $2,000 total shows up in two rows, so check which deposit applies.
+
 - [ ] Date isn't held until the contract is signed and the deposit is in.
 - [ ] Send the [booking confirmation](../templates/booking-confirmation.md) with client portal access.
 - [ ] Move the HubSpot deal to booked.
