@@ -19,6 +19,9 @@ Swap anything in {curly brackets}. Don't read them word for word. Learn the shap
 | [Tri-State transplants](tri-state-transplants.md) | You made the same move. Old accounts and advisors back home | LinkedIn prospecting, Fri 9 AM, then phoning and outreach |
 | [Education Series follow-ups](education-series-follow-up.md) | Already raised their hand | Within a week of each event |
 
+## December 2026 push
+- [Year-end review calls](../year-end-review/README.md): universal cold script for people you know nothing about, plus the December plan and talking points
+
 ## Every call
 - [Voicemails](voicemails.md)
 - [Gatekeepers](gatekeepers.md)
