@@ -9,7 +9,7 @@
 
 ## The team
 ### Chase (DJ Chase), co-founder
-- DJing since age 12.
+- DJing since age 12. 25 years of experience.
 - Bachelor's degree in entertainment business.
 - Worked and performed for Carnival Cruise Line and helped launch Fun Ship 2.0.
 - Ordained minister who can officiate weddings.

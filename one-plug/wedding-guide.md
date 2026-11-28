@@ -25,7 +25,7 @@ Adding the photo booth:
 
 ## Taglines used in the guide
 - "We make more than music, we make memories!"
-- "With 25 years of experience" (to confirm: the guide says 25 years; other notes say DJing since age 12)
+- "With 25 years of experience" (confirmed by Chase, Nov 28, 2026)
 
 ## Reviews quoted in the guide
 - "We got so many compliments on the music and dancing… Our guests as well as us had a blast!" (One Plug wedding couple)
