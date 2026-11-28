@@ -9,6 +9,5 @@ Things still to decide or fill in, as of Nov 27, 2026.
 - [ ] Finish the new website and point oneplugent.com to it
 - [ ] Get a current photo of Chase and Amanda together for the site
 - [ ] Add price ranges for wedding packages and non-wedding events
-- [ ] Confirm the deposit for event totals over $3,000
 - [ ] Decide on a free e-sign tool (pick: DocuSeal, see tools-and-links)
 - [ ] Fill in the "Fill in" sections in the other One Plug notes

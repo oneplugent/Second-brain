@@ -47,8 +47,7 @@ Leads come from:
 | Exactly $2,000 | $500 to $750, by event type. Weddings usually take the larger deposit. |
 | Over $2,000 to $2,750 | $750 |
 | Over $2,750, under $3,000 | $850 |
-| $3,000 | $1,000 |
-| Over $3,000 | To confirm with Chase |
+| $3,000 and over | $1,000 |
 
 - [ ] Date isn't held until the contract is signed and the deposit is in.
 - [ ] Send the [booking confirmation](../templates/booking-confirmation.md) with client portal access.
