@@ -1,0 +1,44 @@
+# Playbook: Inquiry to Booked
+
+Goal: answer every lead fast, send a clear quote, and get the date locked with a signed contract and deposit.
+
+## 1. A lead comes in
+Leads come from:
+- GigSalad
+- The Knot
+- Zola
+- WeddingPro
+- Referrals (planners, venues, BNI Alliance, WPBA, past clients)
+- The website contact form
+
+- [ ] Reply within 24 hours, same day if you can (to confirm)
+- [ ] Check the date on the events sheet first. If it's taken, say so kindly and offer a referral.
+- [ ] Use the [inquiry reply](../templates/inquiry-reply.md) template.
+
+## 2. Log it
+- [ ] Add or update the contact in HubSpot.
+- [ ] Create a deal and set the stage to the first pipeline stage (to confirm: stage names in HubSpot).
+- [ ] Note the lead source, so we know which sites bring bookings.
+
+## 3. Free consultation
+- [ ] Book a free consultation call (phone or video).
+- [ ] Ask: date, venue, guest count, ceremony on site?, cocktail hour?, must-haves, budget range, photo booth interest.
+- [ ] Move the HubSpot deal to the consultation stage (to confirm).
+
+## 4. Quote
+- [ ] Match their needs to a package in [services.md](../services.md): Starter, Premium, Premium Pro or Elite.
+- [ ] Add any add-ons (officiant, ceremony PA, uplighting, photo booth, extra speakers).
+- [ ] Price is customized by event size and type. Chase sets the final number (to confirm: who can send quotes without Chase).
+- [ ] Send the quote. Move the deal to the quote sent stage.
+- [ ] No reply in 3 days? Send the [quote follow-up](../templates/quote-follow-up.md). Try once more after a week, then mark the deal lost (to confirm).
+
+## 5. Book it
+- [ ] Send the contract (to confirm: which tool, for example DJ Intelligence or a PDF).
+- [ ] Collect the deposit to hold the date (to confirm: deposit amount or percent).
+- [ ] Date isn't held until the contract is signed and the deposit is in.
+- [ ] Send the [booking confirmation](../templates/booking-confirmation.md) with client portal access.
+- [ ] Move the HubSpot deal to booked.
+- [ ] Add the event to the [events sheet](https://docs.google.com/spreadsheets/d/1BT-F5z-_XmM3tQWhJH8imK53TlpKvwBEo8cM3wcwk7g/edit): date, client, venue, package, total, deposit, balance.
+- [ ] Add the event to the calendar.
+
+Next: [Booked to event day](booked-to-event-day.md)

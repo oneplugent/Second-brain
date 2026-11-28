@@ -23,6 +23,8 @@ A few habits that help:
 ## Index
 
 - [One Plug Entertainment](one-plug/README.md): DJ, photo booth and events business in Tampa Bay
+  - [Playbooks](one-plug/playbooks/README.md): how to run an event from inquiry to thank-you
+  - [Templates](one-plug/templates/README.md): emails and forms the playbooks use
 - [Financial practice](financial-practice/README.md): the financial services practice
 - [C2 Holdings](c2-holdings/README.md): the planned holding company over the businesses
 - [Research](research/README.md): research and writing projects
