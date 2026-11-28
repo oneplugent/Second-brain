@@ -1,10 +1,10 @@
 # Compliance for Calls
 
-Read this before using any script. This isn't legal advice. Your firm's compliance team has the final word, and their rules may be stricter.
+The rules to follow on every call. This isn't legal advice, and Legacy Wealth Partners' compliance team has the final word.
 
-## Before you use a script
-- [ ] Have your firm's compliance team approve every script before you use it.
-- [ ] Keep a copy of what was approved, and the date.
+## What goes to compliance
+- Call scripts don't need approval (Chase said, Nov 28, 2026).
+- Custom social media content and mass-produced publications, like mailings and newsletters, do go to compliance before use.
 
 ## Who you can call
 - [ ] Check the National Do Not Call Registry and the Florida "no sales solicitation calls" list, plus your firm's internal do-not-call list.
@@ -18,7 +18,7 @@ Read this before using any script. This isn't legal advice. Your firm's complian
 - [ ] No autodialers or recorded messages without the person's written consent.
 
 ## What you say
-- [ ] Start every call with your full name and your firm's name.
+- [ ] Start every call with your full name and Legacy Wealth Partners.
 - [ ] Never promise returns or performance, and never call anything guaranteed or risk-free.
 - [ ] Don't give specific investment advice on a cold call. Save it for a proper meeting.
 - [ ] Stay within what you're licensed for and what your firm allows.

@@ -4,7 +4,7 @@ How Chase fills the calendar for the financial practice: the weekly rhythm, the 
 
 - [Prospecting playbook](playbook.md): weekly rhythm, daily call block, goals, how to log calls
 - [Beating call reluctance](call-reluctance.md): reframes and a pre-call checklist
-- [Compliance for calls](compliance.md): read this before using any script
+- [Compliance for calls](compliance.md): calling hours, call limits and Do Not Call lists
 - [Call scripts](scripts/README.md): openers, voicemails, gatekeepers and objections
 
-Every script here is a draft. Have your firm's compliance team approve it before you use it.
+Scripts don't need compliance approval. Social media posts and mass mailings do (see [compliance](compliance.md)).

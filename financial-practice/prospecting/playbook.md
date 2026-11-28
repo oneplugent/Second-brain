@@ -8,7 +8,7 @@ Built around the blocks already on your calendar (as of Nov 2026, to confirm).
 | Day | Block | Focus |
 |---|---|---|
 | Mon | 9 AM Sandler training | Pick one idea to use in today's calls |
-| Mon | 10:30 AM Nautilus sales meeting | Share last week's numbers, set this week's |
+| Mon | 10:30 AM Nautilus sales meeting | Share last week's numbers against the 7-appointment goal |
 | Mon, Tue, Fri | Noon 401(k) prospecting | Business owners, using the [401(k) script](scripts/business-owner-401k.md) |
 | Tue | 8 AM WPBA | Get one name to call this week |
 | Tue to Thu | Phoning and outreach | Main call block: work Today's Calls |
@@ -27,16 +27,25 @@ Keep it the same every day so it becomes automatic.
 4. **Log each call right after you hang up** (see below). It takes 20 seconds.
 5. **Stop on time** and write down your numbers.
 
-## Daily goals (start small)
+## Goal: 7 appointments a week
+A first appointment is a 15 to 20 minute intro by phone or Zoom: who you are, the practice, the services, and why it's a good fit.
+
+Working back from 7 a week, if about 1 in 5 dials turns into a conversation and about 1 in 5 conversations books an intro:
+- 7 appointments a week means about 35 conversations
+- 35 conversations means about 175 dials, or 35 dials a day over 5 days
+
+These ratios are a starting guess. After two weeks, use your own numbers and adjust.
+Today's Calls shows 30 names a day. You can raise it to 35 in the Settings tab.
+
+## Daily goals (build up to it)
 Count what you control, not who says yes.
 
-| Week | Dials | Conversations | Appointments set |
+| Week | Dials a day | Conversations a day | Appointments a week |
 |---|---|---|---|
-| Weeks 1 and 2 | 10 | 2 | 1 a week |
-| Weeks 3 and 4 | 20 | 4 | 2 a week |
-| After that | 30 (a full Today's Calls list) | 6 | 3 a week |
+| Weeks 1 and 2 | 15 | 3 | 3 |
+| Weeks 3 and 4 | 25 | 5 | 5 |
+| Week 5 on | 35 | 7 | 7 |
 
-These are starting points (to confirm with your own numbers after two weeks).
 Win the day by hitting the dial count, whatever happens on the calls.
 
 ## Logging outcomes in the MASTER call list
@@ -57,6 +66,4 @@ Rules:
 - [ ] Next week's goal: same, or one step up
 
 ## Fill in
-- Your firm's name, as you say it on calls
-- What a "first appointment" is (length, in person or Zoom)
-- Your weekly appointment target from Nautilus
+- Your real dial-to-conversation and conversation-to-appointment numbers after two weeks

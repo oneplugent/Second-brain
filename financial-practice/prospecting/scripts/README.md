@@ -1,6 +1,6 @@
 # Call Scripts
 
-Sandler-style scripts: ask permission, set an up-front contract, ask about pain, and let them say no. Drafts only. Get your firm's compliance team to approve them before use ([compliance](../compliance.md)).
+Sandler-style scripts: ask permission, set an up-front contract, ask about pain, and let them say no. Before calling, check the [calling rules](../compliance.md).
 
 Swap anything in {curly brackets}. Don't read them word for word. Learn the shape and say it your way.
 
@@ -16,8 +16,8 @@ Swap anything in {curly brackets}. Don't read them word for word. Learn the shap
 - [Objections](objections.md)
 
 ## The shape of every call
-1. **Name and firm:** "Hi {name}, it's Chase {last name} with {firm}."
+1. **Name and firm:** "Hi {name}, it's Chase {last name} with Legacy Wealth Partners."
 2. **Permission:** "Did I catch you at a bad time?"
 3. **Up-front contract:** say why you called, how long it takes, and that it's okay for them to say no.
 4. **Pain questions:** two or three questions, then listen.
-5. **Next step:** a specific day and time, or a clear no. Both are fine.
+5. **Next step:** a 15 to 20 minute intro by phone or Zoom on a specific day and time, or a clear no. Both are fine.
