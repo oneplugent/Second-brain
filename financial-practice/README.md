@@ -2,9 +2,10 @@
 
 Notes on the financial services practice: prospecting, call lists, client process and scripts.
 
-No notes yet. Ideas for first notes:
-- How prospecting works week to week
-- Call scripts and follow-up steps
-- Where the master call list lives
+- [Prospecting](prospecting/README.md): weekly rhythm, daily call block, call scripts, and beating call reluctance
+  - [Playbook](prospecting/playbook.md)
+  - [Call reluctance](prospecting/call-reluctance.md)
+  - [Compliance for calls](prospecting/compliance.md)
+  - [Call scripts](prospecting/scripts/README.md)
 
-Keep client account details and personal numbers out of this repo.
+The call list itself lives in the MASTER call list Google Sheet. Keep client names, account details and personal numbers out of this repo.

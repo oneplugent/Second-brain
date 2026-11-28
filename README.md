@@ -26,6 +26,7 @@ A few habits that help:
   - [Playbooks](one-plug/playbooks/README.md): how to run an event from inquiry to thank-you
   - [Templates](one-plug/templates/README.md): emails and forms the playbooks use
 - [Financial practice](financial-practice/README.md): the financial services practice
+  - [Prospecting](financial-practice/prospecting/README.md): call playbook, scripts and beating call reluctance
 - [C2 Holdings](c2-holdings/README.md): the planned holding company over the businesses
 - [Research](research/README.md): research and writing projects
 - [Networking](networking/README.md): BNI, WPBA, referral partners
