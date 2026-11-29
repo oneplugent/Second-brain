@@ -18,6 +18,7 @@ Swap anything in {curly brackets}. Don't read them word for word. Learn the shap
 | [Existing clients](existing-clients.md) | Annual reviews keep clients, and happy clients refer | Phoning and outreach, Tue to Thu (book a few each week) |
 | [Tri-State transplants](tri-state-transplants.md) | You made the same move. Old accounts and advisors back home | LinkedIn prospecting, Fri 9 AM, then phoning and outreach |
 | [Education Series follow-ups](education-series-follow-up.md) | Already raised their hand | Within a week of each event |
+| [Fee-based planning](fee-based-planning.md) | Anyone with an account but no plan. Opens a paid written plan, not a product sale | Phoning and outreach, Tue to Thu |
 
 ## December 2026 push
 - [Year-end review calls](../year-end-review/README.md): universal cold script for people you know nothing about, plus the December plan and talking points
