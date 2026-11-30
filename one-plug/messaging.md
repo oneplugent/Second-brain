@@ -72,6 +72,6 @@ Example:
 - Ordained minister
 
 ## Where this is used
-- Website: every service page opens with the client's problem, and the three cards are written as problem questions with the fix underneath. Home hero leads with planning worries. (Rewritten Nov 30, 2026; on a preview until Chase approves it going live.)
+- Website: every service page opens with the client's problem, and the three cards are written as problem questions with the fix underneath. Home hero leads with planning worries. (Live Nov 30, 2026.)
 - The Knot and WeddingWire descriptions: problem-first versions drafted Nov 30, 2026.
 - Lead replies and social posts: use the tables above to pick the one problem that fits the person.
