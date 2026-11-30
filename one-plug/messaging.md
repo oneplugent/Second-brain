@@ -73,5 +73,5 @@ Example:
 
 ## Where this is used
 - Website: every service page opens with the client's problem, and the three cards are written as problem questions with the fix underneath. Home hero leads with planning worries. (Live Nov 30, 2026.)
-- The Knot and WeddingWire descriptions: problem-first versions drafted Nov 30, 2026.
+- The Knot and WeddingWire descriptions: problem-first versions posted Nov 30, 2026 (each site words it differently; Knot keeps the four package lists).
 - Lead replies and social posts: use the tables above to pick the one problem that fits the person.
