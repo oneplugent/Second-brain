@@ -25,6 +25,7 @@ A few habits that help:
 - [One Plug Entertainment](one-plug/README.md): DJ, photo booth and events business in Tampa Bay
   - [Playbooks](one-plug/playbooks/README.md): how to run an event from inquiry to thank-you
   - [Templates](one-plug/templates/README.md): emails and forms the playbooks use
+  - [Brand](one-plug/brand/README.md): voice, audiences and best examples. Read these first before writing anything for One Plug
 - [Financial practice](financial-practice/README.md): the financial services practice
   - [Prospecting](financial-practice/prospecting/README.md): call playbook, scripts and beating call reluctance
 - [C2 Holdings](c2-holdings/README.md): the planned holding company over the businesses

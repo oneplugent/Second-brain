@@ -12,3 +12,4 @@ Notes on One Plug Entertainment LLC: DJ, photo booth and event services in Tampa
 - [Open items](open-items.md): things still to decide or fill in
 - [Playbooks](playbooks/README.md): step-by-step checklists from inquiry to thank-you
 - [Templates](templates/README.md): emails, timeline form and day-of run sheet
+- [Brand](brand/README.md): voice, audiences and best examples to read before writing anything for One Plug
