@@ -8,6 +8,9 @@
 
 These goals came from earlier chats (to confirm).
 
+## Messaging
+Lead with the problem the client is worried about, then how we fix it, then proof. Full guide: [messaging.md](messaging.md)
+
 ## Referral partners
 - Wedding planners
 - Venues
@@ -18,7 +21,7 @@ Full plan: https://claude.ai/artifact/3zYtenzkKcsi4fLBHwAyp5
 
 ## Website and local search
 - Goal: show up in local searches with little effort.
-- New site: https://oneplug-website-green.vercel.app
+- Site: https://oneplugent.com
 - Local search plan: https://claude.ai/artifact/GtiZeqwJkGeXvMdxq3M4Er
 
 ## Email
