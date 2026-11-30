@@ -1,8 +1,35 @@
 # Call Scripts
 
-Sandler-style scripts: ask permission, set an up-front contract, ask about pain, and let them say no. Before calling, check the [calling rules](../compliance.md): in Florida, 8 AM to 8 PM in the contact's local time, no more than 3 calls to the same person in 24 hours, and check the Do Not Call lists. Keep client names and account details out of this repo.
+Built on Sandler and on the ideas in *Cold Calling Sucks* (see [what we took from the book](../cold-calling-sucks.md)): lead with context, own that it's a cold call, ask for 30 seconds, describe a problem they recognize, and ask if they're open to a short call. Before calling, check the [calling rules](../compliance.md): in Florida, 8 AM to 8 PM in the contact's local time, no more than 3 calls to the same person in 24 hours, and check the Do Not Call lists. Keep client names and account details out of this repo.
 
 Swap anything in {curly brackets}. Don't read them word for word. Learn the shape and say it your way.
+
+## The shape of every call (first 60 seconds)
+1. **Name, firm, context:** "Hi {name}, Chase {last name} with Legacy Wealth Partners." Then one line about them: something you saw, how you know them, or who else you work with like them. Florida wants your name and firm first, so context comes right after.
+2. **Own it and ask for 30 seconds:** "I'll be honest, this is a cold call, but I did my homework. Can I take 30 seconds on why I called you, and then you tell me if it makes sense to talk?"
+3. **The problem:** one sentence about a frustration people like them tell you about, said like you've seen it happen. Say it with some feeling.
+4. **One-sentence fix:** what you do about it, said casually.
+5. **The ask:** "My guess is you've got this handled. But open to 15 to 20 minutes by phone or Zoom, if nothing else so you know what's out there?" Offer two times in the next week or two.
+6. **If they push back:** agree, ask a two-option question, then offer the call with no pressure ([objections](objections.md)).
+
+Don't open with "Did I catch you at a bad time?" or "How's it going?" They tell the person you're about to sell something, and in the book's data they book the fewest meetings.
+
+## Two openers
+- **Context opener** (you have something on them): "{name}, I saw {your post about / that you just / you're with}... I'll be honest, this is a cold call, but it's a researched one. Can I take 30 seconds on why that made me call you, then you tell me if it's worth talking?"
+- **Heard the name** (only when true): "Hi {name}, Chase {last name} with Legacy Wealth Partners. I work with a few other {business owners in BNI / folks in your field}. Heard the name tossed around?" If no: "Ha, guess I'm not as famous as I thought." Then the problem.
+- **No context at all:** "You're going to hate me, but this is a cold call. Mind if I take 30 seconds on why I called, and then you can hang up on me if it's not useful?"
+
+## Tone
+- Context and "heard the name": relaxed, feet up, like they should know you.
+- "This is a cold call": arms up, nothing to hide. Not chipper, not nervous.
+- Problem: a little feeling. Fix and ask: casual, a shrug.
+
+## Rules for every script
+- Only say "a lot of {people like them} tell me..." if it's what you actually hear. Change the problem line until it's true for you.
+- Only say you work with others like them if you do. Never name a client.
+- No promises about returns, savings or results. Nothing "guaranteed" or "risk-free." Don't say "unbiased."
+- Book the intro within 1 to 2 weeks. Meetings set further out get skipped more often.
+- If someone says don't call again, stop, apologize and mark do not call. Never push past that.
 
 ## Who you're calling
 | Audience | Why they matter | Calendar block |
@@ -24,13 +51,6 @@ Swap anything in {curly brackets}. Don't read them word for word. Learn the shap
 - [Year-end review calls](../year-end-review/README.md): universal cold script for people you know nothing about, plus the December plan and talking points
 
 ## Every call
-- [Voicemails](voicemails.md)
+- [Objections](objections.md): the agree, ask, offer method and replies to the common brush-offs
+- [Voicemails and follow-up](voicemails.md): two voicemails, then email
 - [Gatekeepers](gatekeepers.md)
-- [Objections](objections.md)
-
-## The shape of every call
-1. **Name and firm:** "Hi {name}, it's Chase {last name} with Legacy Wealth Partners."
-2. **Permission:** "Did I catch you at a bad time?"
-3. **Up-front contract:** say why you called, how long it takes, and that it's okay for them to say no.
-4. **Pain questions:** two or three questions, then listen.
-5. **Next step:** a 15 to 20 minute intro by phone or Zoom on a specific day and time, or a clear no. Both are fine.

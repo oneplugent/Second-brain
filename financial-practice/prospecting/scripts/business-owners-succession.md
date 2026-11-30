@@ -3,20 +3,28 @@
 For owners with partners, key employees or a business they'll want to sell or pass on someday. These are the larger cases.
 
 ## Opener
-"Hi {name}, it's Chase {last name} with Legacy Wealth Partners. I'm a CFP here in Tampa Bay. You weren't expecting my call. Did I catch you at a bad time?"
+- **Context:** "Hi {name}, Chase {last name} with Legacy Wealth Partners. I saw {you and your partner started the company in / you just brought on a new partner / you've been running it for 20 years}. I'll be honest, this is a cold call, but a researched one. Can I take 30 seconds on why I called, and then you tell me if it's worth talking?"
+- **Heard the name (only if true):** "Hi {name}, Chase {last name} with Legacy Wealth Partners. I work with a few other owners {in BNI / in your industry}. Heard the name tossed around?"
 
-## Up-front contract
-"I'll be quick. I work with business owners on what happens to the business if something happens to them or a partner. I'd like to ask you two or three questions, and you tell me if it's worth a longer conversation. If not, no problem. Fair?"
+## The problem
+"A lot of owners I talk to built the business for 10 or 20 years, and it hits them that if something happened to them or their partner tomorrow, nobody knows who'd buy whom out, or with what money."
 
-## Pain questions
-- "If you or a partner couldn't work tomorrow, what would happen to the business?"
-- "Do you have a buy-sell agreement? When did someone last check that it's funded and the value is current?"
-- "Is there one person, maybe you, the business really can't run without?"
-- "Have you thought about how you'll eventually exit: sell, pass it to family, or to your team?"
-- "What would it mean for your family if the business had to close?"
+## One-sentence fix
+"I help owners put a plan behind that, like a funded buy-sell and key person coverage, so the business and the family are taken care of either way."
 
-## Next step
-"It sounds like it's worth a short intro. I'd take 15 to 20 minutes by phone or Zoom to tell you about my practice, how we help owners with this, and whether we're a good fit. How's {two day/time options}?"
+## The ask
+"You may have this handled already. But open to 15 to 20 minutes by phone or Zoom, if nothing else so you know where the gaps usually are? How's {day this week} or {day next week}?"
+
+## If they want to talk
+- "Do you have a buy-sell agreement? When did someone last check it's funded and the value is current?"
+- "Is there one person, maybe you, the business can't run without?"
+- "How do you see yourself exiting someday: sell, family, or your team?"
+
+## Their objections
+| They say | You say |
+|---|---|
+| "Our attorney handled the buy-sell." | "Good, that's the right start. Just so I don't bug you again, has anyone checked that it's funded, and that the value still matches what the business is worth today?" |
+| "I'm not planning to leave anytime soon." | "Most owners aren't. Is it that it's far off, or that it's just not on the list yet? You're probably not doing anything this month, but it helps to know what the options are before you need them." |
 
 ## Notes
 - Ask who else should be on the call: a partner, their CPA or their attorney. Bigger cases usually need everyone in the room.

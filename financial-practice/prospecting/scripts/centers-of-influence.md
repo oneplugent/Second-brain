@@ -3,25 +3,31 @@
 For CPAs, estate planning attorneys, realtors and mortgage brokers. You're not selling to them. You're building a two-way referral partnership.
 
 ## Opener
-"Hi {name}, it's Chase {last name} with Legacy Wealth Partners. {How you know them: BNI / WPBA / a shared client / I saw your work on ...} Did I catch you at a bad time?"
+"Hi {name}, Chase {last name} with Legacy Wealth Partners. {How you know them: we're both in BNI / I saw you at WPBA / I saw your post about ...}. I'll be honest, I'm calling out of the blue. Can I take 30 seconds on why I called you specifically, then you tell me if it's worth a coffee?"
 
-## Up-front contract
-"I'm a CFP here in Tampa Bay, and I'm looking for a few {CPAs / estate attorneys / realtors / mortgage brokers} I can trust and send my clients to. I'd like to learn about who you work with and see if we'd be a good fit to refer each other. If not, no worries. Fair?"
+Heard the name (only if true): "I work with a few other {CPAs / estate attorneys} {in BNI / around Wesley Chapel}. Heard the name tossed around?"
 
-## Questions
+## The problem
+- **CPAs:** "A lot of CPAs tell me it's frustrating when a client asks a retirement or insurance question in the middle of tax season, and they don't have someone they trust to send them to."
+- **Estate attorneys:** "A lot of attorneys tell me they draft a great trust, and a year later the accounts and beneficiaries still don't match it."
+- **Realtors and mortgage brokers:** "A lot of you tell me new homeowners ask about protecting the mortgage, and you don't have someone to hand them to."
+
+## One-sentence fix
+"I'm a CFP here in Tampa Bay, I work alongside {CPAs / attorneys / realtors}, and I send my clients your way when they need you."
+
+## The ask
+"Open to 15 to 20 minutes by phone or Zoom, or coffee, to see if we'd be a good fit to refer each other? How's {day this week} or {day next week}?"
+
+## If they want to talk
 - "Who's your ideal client?"
 - "What makes a great referral for you?"
-- "When your clients have {retirement, insurance or investment} questions, who do you send them to today?"
-- "What's one thing advisors do that frustrates you?"
+- "Who do you send clients to today for {retirement, insurance or investment} questions?"
 
-By partner:
-- **CPAs:** "Do you see clients with big tax bills or businesses with no retirement plan?"
-- **Estate attorneys:** "After you draft a trust, who helps clients line up their accounts and insurance with it?"
-- **Realtors:** "When clients move here or buy their first home, do they ask about insurance or planning?"
-- **Mortgage brokers:** "Do new homeowners ask you about life insurance to protect the mortgage?"
-
-## Next step
-"Let's do 15 to 20 minutes by phone or Zoom to see how we each work and whether it's a good fit. Or coffee, if you'd rather. How's {two day/time options}?"
+## Their objections
+| They say | You say |
+|---|---|
+| "I already have an advisor I refer to." | "Good, you should. Just so I'm not bugging you, is it one person for everything, or a few for different kinds of clients? Either way, happy to be a second name for the cases that don't fit." |
+| "I don't really do referrals." | "Fair. Is it that it hasn't been worth it before, or just that nobody's asked? No pressure, I'd still like to know who to send your way." |
 
 ## After
 - Send them a referral first, if you can.

@@ -7,6 +7,7 @@ Notes on the financial services practice: prospecting, call lists, client proces
   - [Call reluctance](prospecting/call-reluctance.md)
   - [Compliance for calls](prospecting/compliance.md)
   - [Call scripts](prospecting/scripts/README.md)
+  - [What we took from Cold Calling Sucks](prospecting/cold-calling-sucks.md)
   - [Year-end review calls (December 2026)](prospecting/year-end-review/README.md)
 
 The call list itself lives in the MASTER call list Google Sheet. Keep client names, account details and personal numbers out of this repo.

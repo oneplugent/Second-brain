@@ -4,6 +4,8 @@ Call reluctance is normal, even for experienced advisors. The fix isn't more wil
 
 ## Reframes
 - **I'm not asking for anything yet.** I'm asking for a short conversation to see if it makes sense to talk again.
+- **They're objecting to the interruption, not to me.** Most early nos are a reflex. They don't know what I do yet.
+- **I can just say it's a cold call.** Owning it out loud takes the pressure off both of us.
 - **A no is information, not rejection.** Every no gets me closer to the people who need me now.
 - **I'm the one qualifying them.** Sandler's point: I'm checking whether they're a fit, not begging for a meeting.
 - **They're busy, not mean.** A short or rude answer is about their day, not about me.
@@ -11,12 +13,16 @@ Call reluctance is normal, even for experienced advisors. The fix isn't more wil
 - **The dial count is the goal.** I win the day by making the calls, not by how they go.
 - **I've done harder things.** I've worked a room of strangers for 25 years as a DJ. A phone call is a smaller room.
 
+## Tone
+- Sit back like they should know you. Arms up, nothing to hide.
+- Slow down when they push back. A laugh shows you're a person, not a telemarketer.
+
 ## Pre-call checklist
 - [ ] Water, headset, Today's Calls tab open
 - [ ] Phone on do not disturb, email closed
 - [ ] Compliance check: [calling hours and Do Not Call lists](compliance.md)
 - [ ] Today's dial goal written down
-- [ ] Opener said out loud twice
+- [ ] Opener and problem line said out loud twice
 - [ ] One reason today matters, such as a person I want to help or a goal for 2027
 - [ ] First call in the next 2 minutes
 

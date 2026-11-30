@@ -16,16 +16,19 @@ Built around the blocks already on your calendar (as of Nov 2026, to confirm).
 | Fri | 9 AM LinkedIn prospecting and Send Out Cards | Connect, message, send cards to people you called this week |
 
 ## The daily call block
-Keep it the same every day so it becomes automatic.
+Keep it the same every day so it becomes automatic. Mornings are the best time to call, so when you can, put the main block before lunch.
 
-1. **Warm-up, 5 minutes.**
+1. **Prep before the block, not during it.** For each name on Today's Calls, find one line of context: a LinkedIn post, a new job, how you know them, or who else you work with like them. About a minute per person. No context? Use the no-context opener.
+2. **Warm-up, 5 minutes.**
    - Read the [pre-call checklist](call-reluctance.md#pre-call-checklist).
-   - Say your opener out loud twice.
+   - Say your opener and problem line out loud twice.
    - Stand up for the first call.
-2. **First call within 2 minutes of sitting down.** Don't check email first.
-3. **Work Today's Calls top to bottom.** Don't skip names. The hard ones get easier once they're done.
-4. **Log each call right after you hang up** (see below). It takes 20 seconds.
-5. **Stop on time** and write down your numbers.
+3. **First call within 2 minutes of sitting down.** Close email until the block ends.
+4. **Work Today's Calls top to bottom.** Don't skip names, and don't linger between dials. The hard ones get easier once they're done.
+5. **Log each call right after you hang up** (see below). It takes 20 seconds.
+6. **Stop on time** and write down your numbers.
+
+How every call goes: [the shape of every call](scripts/README.md#the-shape-of-every-call-first-60-seconds). Where it comes from: [what we took from Cold Calling Sucks](cold-calling-sucks.md).
 
 ## Goal: 7 appointments a week
 A first appointment is a 15 to 20 minute intro by phone or Zoom: who you are, the practice, the services, and why it's a good fit.
@@ -59,10 +62,21 @@ Rules:
 - If someone asks not to be called again, mark them do not call that day and never call again.
 - Keep client account details out of the sheet and out of this repo.
 
+Also note in Notes:
+- **The number's quality,** so you never waste a dial twice: "good number" (their voicemail confirms it's them), "unsure" (generic voicemail), or "bad number" (wrong number, fax, always busy). Don't call bad numbers again.
+- **Hang-ups:** the date, time and exactly what they said. Call back about a week later and use it ([how](scripts/objections.md#before-youve-said-why-you-called)).
+- **Voicemails left:** two at most, then email only ([follow-up rhythm](scripts/voicemails.md#follow-up-rhythm-for-one-person)).
+
+## Booking and confirming
+- Book the intro within 1 to 2 weeks. Meetings set further out get skipped more often.
+- Send a day-before confirmation that shows you prepared, and a week-before note if it's 2+ weeks out.
+- No-show: move the invite 3 or 4 days out and email backup times. Templates are in [voicemails and follow-up](scripts/voicemails.md#confirming-the-meeting).
+
 ## Weekly review (Friday, 10 minutes)
 - [ ] Dials, conversations and appointments this week
-- [ ] Which opener got the most conversations
-- [ ] Which objection came up most
+- [ ] Which opener and problem line got the most "sure, go ahead" answers
+- [ ] Which objection came up most, and practice the reply
+- [ ] How many booked intros showed up
 - [ ] Next week's goal: same, or one step up
 
 ## Fill in
