@@ -42,6 +42,8 @@ Don't open with "Did I catch you at a bad time?" or "How's it going?" They tell 
 | [Pre-retirees, 55 and up](pre-retirees.md) | Rollovers, retirement income and legacy. Bigger assets | Phoning and outreach, Tue to Thu |
 | [High-earning professionals](high-earning-professionals.md) | Physicians, dentists, attorneys. High income, little time | LinkedIn prospecting, Fri 9 AM, then calls early or late in the day |
 | [Centers of influence](centers-of-influence.md) | CPAs, estate attorneys, realtors, mortgage brokers. One partner can send many clients | After BNI (Thu) and WPBA (Tue), plus phoning and outreach |
+| [Referral partners](referral-partners.md) | P&C insurance agents, business brokers, practice consultants. Less crowded than CPAs | Partner calls Wed, plus one-to-ones after BNI (Thu) and WPBA (Tue) |
+| [Tax planning](tax-planning.md) | Owners, pre-retirees with $1M+, physicians. Opens fee-based tax planning | 401(k) blocks for owners, phoning and outreach Tue to Thu for the rest |
 | [Existing clients](existing-clients.md) | Annual reviews keep clients, and happy clients refer | Phoning and outreach, Tue to Thu (book a few each week) |
 | [Tri-State transplants](tri-state-transplants.md) | You made the same move. Old accounts and advisors back home | LinkedIn prospecting, Fri 9 AM, then phoning and outreach |
 | [Education Series follow-ups](education-series-follow-up.md) | Already raised their hand | Within a week of each event |
@@ -49,6 +51,7 @@ Don't open with "Did I catch you at a bad time?" or "How's it going?" They tell 
 
 ## December 2026 push
 - [Year-end review calls](../year-end-review/README.md): universal cold script for people you know nothing about, plus the December plan and talking points
+- [Tax planning campaign](../tax-planning-campaign/README.md): runs Dec 2026 to Sep 2027, using the [tax planning](tax-planning.md) and [referral partner](referral-partners.md) scripts
 
 ## Every call
 - [Objections](objections.md): the agree, ask, offer method and replies to the common brush-offs

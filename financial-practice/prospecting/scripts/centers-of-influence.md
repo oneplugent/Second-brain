@@ -2,6 +2,8 @@
 
 For CPAs, estate planning attorneys, realtors and mortgage brokers. You're not selling to them. You're building a two-way referral partnership.
 
+Dec 1, 2026: Chase found CPAs act as gatekeepers and already have advisors, so CPAs are now a light touch. Insurance agents, business brokers and practice consultants come first: see [referral partners](referral-partners.md).
+
 ## Opener
 "Hi {name}, Chase {last name} with Legacy Wealth Partners. {How you know them: we're both in BNI / I saw you at WPBA / I saw your post about ...}. I'll be honest, I'm calling out of the blue. Can I take 30 seconds on why I called you specifically, then you tell me if it's worth a coffee?"
 
