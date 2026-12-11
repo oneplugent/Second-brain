@@ -8,6 +8,8 @@ Context files for anything written in One Plug's name: social posts, website cop
 2. [Audiences](audiences.md): couples and company party clients, and what each cares about
 3. [Examples](examples.md): the best copy already in this repo
 4. [Messaging](../messaging.md): the problem-first rule and the problem-fix tables
+5. [Visual rules](visual-rules.md): exact colors, fonts, logo placement, templates first and a "never do" list, for Canva graphics
+6. Corrections log: every design fix Chase makes, as a rule. It lives in the "Corrections log" tab of the social posts prompt doc: https://claude.ai/artifact/AwktRPHRS9GsYVisR9xjFp
 
 Everything here comes from this repo's One Plug notes. Lines marked "(inferred)" are my read of the existing copy, not something Chase said. Check them before relying on them.
 
