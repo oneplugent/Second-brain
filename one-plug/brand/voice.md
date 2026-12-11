@@ -34,4 +34,5 @@ Lead with the client's worry, then how we fix it, then proof. Full guide: [messa
 ## Format habits
 - Emails: open with "Hi {first name}," and sign off "Chase / One Plug Entertainment".
 - Headlines work well as questions ("Worried about an empty dance floor?").
+- Headlines on designs are aspirational: turn the worry into the night they want ("The Dance Floor Never Empties"), not the service or "Now Booking Your Wedding". "Now Booking" stays a small label above it (Chase chose this, Dec 11, 2026).
 - End with one clear next step: check your date, book a free consultation, or reply with event details.
