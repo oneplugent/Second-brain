@@ -6,7 +6,7 @@ How One Plug graphics look, so Claude only swaps text and photos instead of rede
 Work in this order every time:
 1. **Brand Templates** in Canva. None yet. Once Chase approves a design, it can become one named "OP – [post type]".
 2. **Chase's favorite designs**, copied, with only the text and photos swapped. Fill in: 2 or 3 Canva designs Chase loves. Until then:
-   - "One Plug 2027 Weddings – Instagram/Facebook Post", page 2: model for photo posts (swap out its year and "25 years" footer)
+   - "One Plug 2027 Weddings – Instagram/Facebook Post", page 2: model for photo posts
    - "One Plug Entertainment wedding quote card": model for review posts
 3. **A new design** only when nothing above fits, built with the brand kit and these rules.
 
@@ -25,7 +25,7 @@ Use only these. At most 3 plus white in one design.
 ## Fonts
 At most 2 in one design.
 - **Headlines:** the elegant serif, Canva font ID YACgEdRnAX0 ("Your Party. Your Playlist.", "Small venue? Big party.")
-- **Labels, buttons and bold headlines:** the bold sans, Canva font ID YACgEZ1cb1Q ("NOW BOOKING", "2027 Weddings")
+- **Labels, buttons and bold headlines:** the bold sans, Canva font ID YACgEZ1cb1Q ("NOW BOOKING", "Your Wedding")
 - **Supporting text:** Canva font ID YACgEev4gKc (quotes, captions)
 
 Fill in: the font names, from the brand kit in Canva.
