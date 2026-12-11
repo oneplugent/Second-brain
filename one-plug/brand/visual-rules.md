@@ -6,7 +6,7 @@ How One Plug graphics look, so Claude only swaps text and photos instead of rede
 Work in this order every time:
 1. **Brand Templates** in Canva. None yet. Once Chase approves a design, it can become one named "OP – [post type]".
 2. **Chase's favorite designs**, copied, with only the text and photos swapped. Fill in: 2 or 3 Canva designs Chase loves. Until then:
-   - "One Plug 2027 Weddings – Instagram/Facebook Post", page 2: model for photo posts
+   - "One Plug 2027 Weddings – Instagram/Facebook Post", page 2: model for photo posts (swap out its year and "25 years" footer)
    - "One Plug Entertainment wedding quote card": model for review posts
 3. **A new design** only when nothing above fits, built with the brand kit and these rules.
 
@@ -39,7 +39,7 @@ Fill in: the font names, from the brand kit in Canva.
 - A curved navy band with a thin gold edge across the bottom third of a photo post
 - A short gold line between headline and subline
 - A gold rounded button with navy capital letters for the call to action
-- A small white footer line: "25 years of experience · Greater Tampa Bay · oneplugent.com · @OnePlugENT"
+- A small white footer line: "Greater Tampa Bay · oneplugent.com · @OnePlugENT"
 
 ## Text and layout
 - One headline (7 words or fewer), one support line, one call-to-action or brand line
@@ -54,7 +54,7 @@ Fill in: the font names, from the brand kit in Canva.
 - Emoji, clip art or generic icons on a design
 - Packages, price lists or a flyer's worth of text in a social post
 - Prices or a phone number unless Chase gives them for that post
-- "In business since 2013": One Plug started in February 2012. Use "25 years of experience" or "since 2012".
+- Dates or years of any kind: founding year, years in business, "25 years of experience", wedding or review dates. Show the problem we solve and the experience instead (Chase said, Dec 11, 2026). The one exception is the date of an upcoming event the post is about.
 - Award badges (like The Knot) unless Chase confirms they're current
 
 ## Corrections log

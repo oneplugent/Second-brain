@@ -22,9 +22,10 @@ Lead with the client's worry, then how we fix it, then proof. Full guide: [messa
 - "client portal" for planning music and timelines
 - "free consultation"
 - "Tampa Bay" and "the Greater Tampa Bay"
-- Proof: "hundreds of weddings", "25 years of experience", "5.0 stars on The Knot"
+- Proof: "hundreds of weddings", "5.0 stars on The Knot", real reviews
 
 ## Words to avoid
+- Dates and years: founding year, years in business, "25 years of experience", wedding or review dates. Chase said that information isn't important; focus on the problems we solve and the experience we provide (Chase said, Dec 11, 2026)
 - "boutique", "top-level quality", "best DJ" and other self-praise as an opener (from the messaging guide)
 - Adjectives in place of what we actually do
 - Prices in social posts or first replies. Point to a quote or consultation instead (inferred from the templates, which leave prices to [services](../services.md))

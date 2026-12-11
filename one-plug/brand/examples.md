@@ -9,7 +9,7 @@ From [messaging](../messaging.md):
 ## Taglines
 From the [wedding guide](../wedding-guide.md):
 - "We make more than music, we make memories!"
-- "With 25 years of experience"
+- "With 25 years of experience" (retired Dec 11, 2026: Chase wants no dates or years in marketing)
 - "Celebrate. We handle the rest."
 
 From [about](../about.md):
